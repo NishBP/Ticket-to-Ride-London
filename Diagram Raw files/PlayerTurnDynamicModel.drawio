@@ -1,0 +1,502 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36" scale="1" border="0" version="29.6.6">
+  <diagram name="Page-1" id="PlayerTurnSequenceDiagram">
+    <mxGraphModel grid="0" page="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" pageScale="1" pageWidth="1600" pageHeight="2000" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="lb_game" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="&lt;b&gt;Game&lt;/b&gt;" vertex="1">
+          <mxGeometry height="40" width="120" x="80" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="lb_player" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="&lt;b&gt;Player&lt;/b&gt;" vertex="1">
+          <mxGeometry height="40" width="120" x="280" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="lb_traincarddeck" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="&lt;b&gt;TrainCardDeck&lt;/b&gt;" vertex="1">
+          <mxGeometry height="40" width="120" x="500" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="lb_faceup" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="&lt;b&gt;FaceUp&lt;/b&gt;&lt;div&gt;&lt;b&gt;TrainCardArea&lt;/b&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="40" width="120" x="700" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="lb_destdeck" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="&lt;b&gt;Destination&lt;/b&gt;&lt;div&gt;&lt;b&gt;TicketDeck&lt;/b&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="40" width="120" x="920" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="lb_board" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="&lt;b&gt;Board&lt;/b&gt;" vertex="1">
+          <mxGeometry height="40" width="120" x="1140" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="lb_route" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="&lt;b&gt;Route&lt;/b&gt;" vertex="1">
+          <mxGeometry height="40" width="120" x="1360" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="ll_game_dash" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;endFill=0;dashed=1;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="140" y="80" as="sourcePoint" />
+            <mxPoint x="140" y="120" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ll_player_dash" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;endFill=0;dashed=1;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="340" y="80" as="sourcePoint" />
+            <mxPoint x="340" y="1780" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ll_tcd_dash" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;endFill=0;dashed=1;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="560" y="80" as="sourcePoint" />
+            <mxPoint x="560" y="1780" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ll_faceup_dash" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;endFill=0;dashed=1;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="760" y="80" as="sourcePoint" />
+            <mxPoint x="760" y="1780" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ll_destdeck_dash" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;endFill=0;dashed=1;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="980" y="80" as="sourcePoint" />
+            <mxPoint x="980" y="1780" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ll_board_dash" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;endFill=0;dashed=1;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1200" y="80" as="sourcePoint" />
+            <mxPoint x="1200" y="1780" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ll_route_dash" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;endFill=0;dashed=1;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1420" y="80" as="sourcePoint" />
+            <mxPoint x="1420" y="1780" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="act_game" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="1640" width="20" x="130" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="note_start" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;b&gt;Player Turn begins (currentPlayer&#39;s turn)&lt;/b&gt;" vertex="1">
+          <mxGeometry height="20" width="300" x="250" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="msg_selectAction" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="150" y="160" as="sourcePoint" />
+            <mxPoint x="330" y="160" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lbl_selectAction" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="selectAction()" vertex="1">
+          <mxGeometry height="20" width="120" x="190" y="140" as="geometry" />
+        </mxCell>
+        <mxCell id="act_player_choose" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="30" width="20" x="330" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="lbl_chooseAction" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="chooseAction()" vertex="1">
+          <mxGeometry height="20" width="100" x="350" y="165" as="geometry" />
+        </mxCell>
+        <mxCell id="msg_returnAction" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;dashed=1;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="330" y="200" as="sourcePoint" />
+            <mxPoint x="150" y="200" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lbl_returnAction" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="action selected" vertex="1">
+          <mxGeometry height="20" width="120" x="190" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="alt_box" parent="1" style="rounded=0;whiteSpace=wrap;html=1;dashed=1;fillColor=none;" value="" vertex="1">
+          <mxGeometry height="1440" width="1380" x="40" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="alt_label" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;fontStyle=1" value="alt" vertex="1">
+          <mxGeometry height="20" width="30" x="45" y="242" as="geometry" />
+        </mxCell>
+        <mxCell id="alt1_label" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;" value="[ action == DRAW_TRAIN_CARDS ]" vertex="1">
+          <mxGeometry height="20" width="220" x="80" y="260" as="geometry" />
+        </mxCell>
+        <mxCell id="msg_getAvail1" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="150" y="300" as="sourcePoint" />
+            <mxPoint x="750" y="300" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lbl_getAvail1" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="getAvailableCards()" vertex="1">
+          <mxGeometry height="20" width="130" x="380" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="act_faceup1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="30" width="20" x="750" y="300" as="geometry" />
+        </mxCell>
+        <mxCell id="msg_retFaceUp1" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;dashed=1;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="750" y="320" as="sourcePoint" />
+            <mxPoint x="150" y="320" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lbl_retFaceUp1" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="5 faceUpCards" vertex="1">
+          <mxGeometry height="20" width="100" x="380" y="320" as="geometry" />
+        </mxCell>
+        <mxCell id="msg_selectCard1" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="150" y="360" as="sourcePoint" />
+            <mxPoint x="330" y="360" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lbl_selectCard1" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="selectCard(faceUpCards)" vertex="1">
+          <mxGeometry height="20" width="150" x="170" y="340" as="geometry" />
+        </mxCell>
+        <mxCell id="act_player_card1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="30" width="20" x="330" y="360" as="geometry" />
+        </mxCell>
+        <mxCell id="msg_retChoice1" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;dashed=1;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="330" y="380" as="sourcePoint" />
+            <mxPoint x="150" y="380" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lbl_retChoice1" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="cardChoice" vertex="1">
+          <mxGeometry height="20" width="80" x="195" y="380" as="geometry" />
+        </mxCell>
+        <mxCell id="inner_alt1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;dashed=1;fillColor=none;" value="" vertex="1">
+          <mxGeometry height="200" width="800" x="60" y="410" as="geometry" />
+        </mxCell>
+        <mxCell id="inner_alt1_label" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;fontStyle=1" value="alt" vertex="1">
+          <mxGeometry height="20" width="30" x="65" y="412" as="geometry" />
+        </mxCell>
+        <mxCell id="inner_alt1a_label" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;" value="[ chose faceUp card ]" vertex="1">
+          <mxGeometry height="20" width="150" x="100" y="430" as="geometry" />
+        </mxCell>
+        <mxCell id="msg_takeCard1" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="150" y="460" as="sourcePoint" />
+            <mxPoint x="750" y="460" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lbl_takeCard1" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="takeCard(card)" vertex="1">
+          <mxGeometry height="20" width="100" x="380" y="440" as="geometry" />
+        </mxCell>
+        <mxCell id="act_faceup_take1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="30" width="20" x="750" y="460" as="geometry" />
+        </mxCell>
+        <mxCell id="msg_drawReplace1" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="750" y="480" as="sourcePoint" />
+            <mxPoint x="550" y="480" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lbl_drawReplace1" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="drawReplacement()" vertex="1">
+          <mxGeometry height="20" width="120" x="600" y="480" as="geometry" />
+        </mxCell>
+        <mxCell id="act_tcd_replace1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="20" width="20" x="550" y="475" as="geometry" />
+        </mxCell>
+        <mxCell id="inner_alt1_sep" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;dashed=1;strokeWidth=1;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="60" y="510" as="sourcePoint" />
+            <mxPoint x="860" y="510" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="inner_alt1b_label" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;" value="[ chose deck (blind draw) ]" vertex="1">
+          <mxGeometry height="20" width="180" x="100" y="515" as="geometry" />
+        </mxCell>
+        <mxCell id="msg_drawDeck1" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="150" y="550" as="sourcePoint" />
+            <mxPoint x="550" y="550" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lbl_drawDeck1" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="drawCard()" vertex="1">
+          <mxGeometry height="20" width="80" x="310" y="530" as="geometry" />
+        </mxCell>
+        <mxCell id="act_tcd_draw1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="30" width="20" x="550" y="545" as="geometry" />
+        </mxCell>
+        <mxCell id="msg_retDeck1" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;dashed=1;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="550" y="570" as="sourcePoint" />
+            <mxPoint x="150" y="570" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lbl_retDeck1" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="TrainCard" vertex="1">
+          <mxGeometry height="20" width="80" x="310" y="570" as="geometry" />
+        </mxCell>
+        <mxCell id="msg_addHand1" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="150" y="630" as="sourcePoint" />
+            <mxPoint x="330" y="630" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lbl_addHand1" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="addToHand(card)" vertex="1">
+          <mxGeometry height="20" width="120" x="180" y="612" as="geometry" />
+        </mxCell>
+        <mxCell id="lbl_locoCheck" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;fontStyle=2" value="Note: if faceUp card was Locomotive, player draws only 1 card total (skip 2nd draw)" vertex="1">
+          <mxGeometry height="20" width="440" x="60" y="655" as="geometry" />
+        </mxCell>
+        <mxCell id="inner_alt_loco" parent="1" style="rounded=0;whiteSpace=wrap;html=1;dashed=1;fillColor=none;" value="" vertex="1">
+          <mxGeometry height="160" width="800" x="60" y="680" as="geometry" />
+        </mxCell>
+        <mxCell id="inner_alt_loco_label" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;fontStyle=1" value="alt" vertex="1">
+          <mxGeometry height="20" width="30" x="65" y="682" as="geometry" />
+        </mxCell>
+        <mxCell id="lbl_loco_guard" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;" value="[ first card was NOT a faceUp Locomotive ]" vertex="1">
+          <mxGeometry height="20" width="280" x="100" y="700" as="geometry" />
+        </mxCell>
+        <mxCell id="msg_selectCard2" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="150" y="730" as="sourcePoint" />
+            <mxPoint x="330" y="730" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lbl_selectCard2" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="selectSecondCard()" vertex="1">
+          <mxGeometry height="20" width="130" x="170" y="710" as="geometry" />
+        </mxCell>
+        <mxCell id="act_player_card2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="20" width="20" x="330" y="725" as="geometry" />
+        </mxCell>
+        <mxCell id="msg_retChoice2" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;dashed=1;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="330" y="760" as="sourcePoint" />
+            <mxPoint x="150" y="760" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lbl_retChoice2" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="cardChoice (cannot be faceUp Locomotive)" vertex="1">
+          <mxGeometry height="20" width="280" x="170" y="760" as="geometry" />
+        </mxCell>
+        <mxCell id="msg_addHand2" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="150" y="800" as="sourcePoint" />
+            <mxPoint x="330" y="800" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lbl_addHand2" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="addToHand(card2)" vertex="1">
+          <mxGeometry height="20" width="120" x="180" y="782" as="geometry" />
+        </mxCell>
+        <mxCell id="msg_check3loco" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="150" y="860" as="sourcePoint" />
+            <mxPoint x="750" y="860" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lbl_check3loco" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="checkAndRefreshFaceUp()" vertex="1">
+          <mxGeometry height="20" width="180" x="350" y="840" as="geometry" />
+        </mxCell>
+        <mxCell id="act_faceup_check" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="30" width="20" x="750" y="855" as="geometry" />
+        </mxCell>
+        <mxCell id="lbl_3loco_note" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;fontStyle=2" value="If 3+ Locomotives faceUp: discard all 5, draw 5 new from TrainCardDeck" vertex="1">
+          <mxGeometry height="20" width="420" x="400" y="885" as="geometry" />
+        </mxCell>
+        <mxCell id="alt_sep1" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;dashed=1;strokeWidth=1;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="40" y="920" as="sourcePoint" />
+            <mxPoint x="1420" y="920" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="alt2_label" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;" value="[ action == CLAIM_ROUTE ]" vertex="1">
+          <mxGeometry height="20" width="200" x="80" y="930" as="geometry" />
+        </mxCell>
+        <mxCell id="msg_selectRoute" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="150" y="970" as="sourcePoint" />
+            <mxPoint x="330" y="970" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lbl_selectRoute" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="selectRoute()" vertex="1">
+          <mxGeometry height="20" width="100" x="190" y="950" as="geometry" />
+        </mxCell>
+        <mxCell id="act_player_route" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="20" width="20" x="330" y="965" as="geometry" />
+        </mxCell>
+        <mxCell id="msg_retRoute" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;dashed=1;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="330" y="1000" as="sourcePoint" />
+            <mxPoint x="150" y="1000" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lbl_retRoute" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="selectedRoute" vertex="1">
+          <mxGeometry height="20" width="100" x="190" y="1000" as="geometry" />
+        </mxCell>
+        <mxCell id="msg_validateRoute" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="150" y="1040" as="sourcePoint" />
+            <mxPoint x="1190" y="1040" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lbl_validateRoute" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="validateRoute(route, player)" vertex="1">
+          <mxGeometry height="20" width="200" x="550" y="1020" as="geometry" />
+        </mxCell>
+        <mxCell id="act_board_validate" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="40" width="20" x="1190" y="1035" as="geometry" />
+        </mxCell>
+        <mxCell id="msg_isClaimed" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="1210" y="1055" as="sourcePoint" />
+            <mxPoint x="1410" y="1055" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lbl_isClaimed" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="isClaimed()" vertex="1">
+          <mxGeometry height="20" width="80" x="1270" y="1038" as="geometry" />
+        </mxCell>
+        <mxCell id="act_route_check" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="20" width="20" x="1410" y="1050" as="geometry" />
+        </mxCell>
+        <mxCell id="msg_retValid" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;dashed=1;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="1190" y="1090" as="sourcePoint" />
+            <mxPoint x="150" y="1090" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lbl_retValid" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="isValid" vertex="1">
+          <mxGeometry height="20" width="60" x="620" y="1090" as="geometry" />
+        </mxCell>
+        <mxCell id="msg_playCards" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="150" y="1130" as="sourcePoint" />
+            <mxPoint x="330" y="1130" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lbl_playCards" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="playCards(route)" vertex="1">
+          <mxGeometry height="20" width="110" x="180" y="1112" as="geometry" />
+        </mxCell>
+        <mxCell id="act_player_play" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="20" width="20" x="330" y="1125" as="geometry" />
+        </mxCell>
+        <mxCell id="msg_retUsedCards" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;dashed=1;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="330" y="1155" as="sourcePoint" />
+            <mxPoint x="150" y="1155" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lbl_retUsedCards" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="usedCards discarded" vertex="1">
+          <mxGeometry height="20" width="130" x="180" y="1155" as="geometry" />
+        </mxCell>
+        <mxCell id="msg_claimRoute" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="150" y="1190" as="sourcePoint" />
+            <mxPoint x="1410" y="1190" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lbl_claimRoute" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="claim(player)" vertex="1">
+          <mxGeometry height="20" width="100" x="700" y="1172" as="geometry" />
+        </mxCell>
+        <mxCell id="act_route_claim" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="20" width="20" x="1410" y="1185" as="geometry" />
+        </mxCell>
+        <mxCell id="lbl_setClaimed" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="isClaimed = true" vertex="1">
+          <mxGeometry height="20" width="110" x="1430" y="1185" as="geometry" />
+        </mxCell>
+        <mxCell id="msg_updateScore" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="150" y="1230" as="sourcePoint" />
+            <mxPoint x="330" y="1230" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lbl_updateScore" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="updateScore(points)" vertex="1">
+          <mxGeometry height="20" width="130" x="175" y="1212" as="geometry" />
+        </mxCell>
+        <mxCell id="msg_removeTrains" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="150" y="1270" as="sourcePoint" />
+            <mxPoint x="330" y="1270" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lbl_removeTrains" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;span&gt;removeTrains(route.length)&lt;/span&gt;" vertex="1">
+          <mxGeometry height="20" width="170" x="165" y="1252" as="geometry" />
+        </mxCell>
+        <mxCell id="act_player_trains" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="20" width="20" x="330" y="1265" as="geometry" />
+        </mxCell>
+        <mxCell id="lbl_remainingTrains" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;span&gt;RemainingTrains -= route.length&lt;/span&gt;" vertex="1">
+          <mxGeometry height="20" width="200" x="350" y="1265" as="geometry" />
+        </mxCell>
+        <mxCell id="alt_sep2" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;dashed=1;strokeWidth=1;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="40" y="1310" as="sourcePoint" />
+            <mxPoint x="1420" y="1310" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="alt3_label" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;" value="[ action == DRAW_DESTINATION_TICKETS ]" vertex="1">
+          <mxGeometry height="20" width="280" x="80" y="1320" as="geometry" />
+        </mxCell>
+        <mxCell id="msg_drawTickets" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="150" y="1360" as="sourcePoint" />
+            <mxPoint x="970" y="1360" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lbl_drawTickets" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="drawTickets(3)" vertex="1">
+          <mxGeometry height="20" width="100" x="500" y="1340" as="geometry" />
+        </mxCell>
+        <mxCell id="act_destdeck_draw" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="30" width="20" x="970" y="1355" as="geometry" />
+        </mxCell>
+        <mxCell id="msg_retTickets" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;dashed=1;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="970" y="1380" as="sourcePoint" />
+            <mxPoint x="150" y="1380" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lbl_retTickets" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="3 DestinationTickets" vertex="1">
+          <mxGeometry height="20" width="140" x="480" y="1380" as="geometry" />
+        </mxCell>
+        <mxCell id="msg_selectTickets" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="150" y="1420" as="sourcePoint" />
+            <mxPoint x="330" y="1420" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lbl_selectTickets" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="selectTickets(tickets)" vertex="1">
+          <mxGeometry height="20" width="140" x="170" y="1400" as="geometry" />
+        </mxCell>
+        <mxCell id="act_player_tickets" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="30" width="20" x="330" y="1415" as="geometry" />
+        </mxCell>
+        <mxCell id="lbl_keepTickets" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="keepTickets(&amp;gt;=1)" vertex="1">
+          <mxGeometry height="20" width="110" x="350" y="1420" as="geometry" />
+        </mxCell>
+        <mxCell id="msg_retDiscardTickets" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;dashed=1;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="330" y="1455" as="sourcePoint" />
+            <mxPoint x="150" y="1455" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lbl_retDiscardTickets" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="return discards" vertex="1">
+          <mxGeometry height="20" width="100" x="190" y="1455" as="geometry" />
+        </mxCell>
+        <mxCell id="msg_returnToBottom" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="150" y="1500" as="sourcePoint" />
+            <mxPoint x="970" y="1500" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lbl_returnToBottom" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="returnToBottom(discards)" vertex="1">
+          <mxGeometry height="20" width="160" x="470" y="1480" as="geometry" />
+        </mxCell>
+        <mxCell id="msg_checkEndGame" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="150" y="1700" as="sourcePoint" />
+            <mxPoint x="330" y="1700" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lbl_checkEndGame" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="getRemainingTrains()" vertex="1">
+          <mxGeometry height="20" width="140" x="170" y="1680" as="geometry" />
+        </mxCell>
+        <mxCell id="act_player_end" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="20" width="20" x="330" y="1695" as="geometry" />
+        </mxCell>
+        <mxCell id="msg_retTrains" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;dashed=1;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="330" y="1725" as="sourcePoint" />
+            <mxPoint x="150" y="1725" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lbl_retTrains" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="remainingTrains" vertex="1">
+          <mxGeometry height="20" width="100" x="190" y="1725" as="geometry" />
+        </mxCell>
+        <mxCell id="lbl_switchPlayer" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="switchToNextPlayer()" vertex="1">
+          <mxGeometry height="20" width="140" x="60" y="1750" as="geometry" />
+        </mxCell>
+        <mxCell id="bottom_bar" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;strokeWidth=5;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="40" y="1800" as="sourcePoint" />
+            <mxPoint x="1500" y="1800" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lbl_end_note" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;b&gt;Turn Complete. If remainingTrains &amp;lt;= 2, trigger final round. Next player begins their turn.&lt;/b&gt;" vertex="1">
+          <mxGeometry height="20" width="550" x="500" y="1810" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
