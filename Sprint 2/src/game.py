@@ -3,9 +3,7 @@ loop. The GUI talks to a Game instance through `perform_action()` and
 listens for state changes via `GameObserver`."""
 
 from __future__ import annotations
-
 from typing import Dict, List, Optional
-
 from .actions import (
     Action,
     DrawDestinationTicketsAction,

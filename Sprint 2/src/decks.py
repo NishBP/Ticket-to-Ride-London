@@ -1,10 +1,8 @@
 """Decks and the face-up Train Card area."""
 
 from __future__ import annotations
-
 import random
 from typing import List, Optional
-
 from .cards import DestinationTicket, TrainCard
 from .enums import TrainColor
 

@@ -7,10 +7,8 @@ Game controller calls `validate()` before `execute()` so illegal moves
 never mutate state."""
 
 from __future__ import annotations
-
 from abc import ABC, abstractmethod
 from typing import List, Optional, TYPE_CHECKING
-
 from .cards import DestinationTicket, TrainCard
 from .enums import TrainColor
 

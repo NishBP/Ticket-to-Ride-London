@@ -2,7 +2,6 @@
 final score calculation including completed/incomplete tickets."""
 
 from __future__ import annotations
-
 from collections import defaultdict
 from typing import Dict, Iterable, List, Set, Tuple, TYPE_CHECKING
 

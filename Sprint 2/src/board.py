@@ -1,9 +1,7 @@
 """Board, City and Route — the static map state."""
 
 from __future__ import annotations
-
 from typing import List, Optional, Tuple
-
 from .enums import TrainColor
 
 

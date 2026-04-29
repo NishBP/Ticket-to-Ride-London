@@ -8,9 +8,7 @@ rough screen positions used by the GUI layer to draw cities; the
 model itself does not depend on them."""
 
 from __future__ import annotations
-
 from typing import Dict, List, Tuple
-
 from .board import Board, City, Route
 from .cards import DestinationTicket, TrainCard
 from .decks import DestinationTicketDeck, TrainCardDeck

@@ -5,9 +5,7 @@ The model never imports tkinter — the only coupling is via these
 hooks. See design rationale §5 (Observer pattern)."""
 
 from __future__ import annotations
-
 from typing import List, TYPE_CHECKING
-
 if TYPE_CHECKING:
     from .cards import DestinationTicket, TrainCard
     from .player import Player

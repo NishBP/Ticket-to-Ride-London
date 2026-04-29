@@ -1,7 +1,6 @@
 """Card value objects: TrainCard and DestinationTicket."""
 
 from __future__ import annotations
-
 from .board import City
 from .enums import TrainColor
 

@@ -1,10 +1,8 @@
 """Player aggregate."""
 
 from __future__ import annotations
-
 from collections import Counter
 from typing import Dict, List
-
 from .cards import DestinationTicket, TrainCard
 from .enums import TrainColor
 
