@@ -17,23 +17,23 @@ from .enums import TrainColor
 
 # (name, x, y)
 _CITY_DEFS: List[Tuple[str, int, int]] = [
-    ("King's Cross",      560, 60),
+    ("King's Cross",      420, 90),
     ("Regent's Park",     280, 90),
-    ("Brick Lane",        780, 90),
+    ("Brick Lane",        820, 160),
     ("Baker Street",      150, 180),
-    ("The Charterhouse",  600, 200),
-    ("British Museum",    420, 250),
-    ("St Paul's",         620, 290),
-    ("Tower of London",   820, 320),
-    ("Piccadilly Circus", 280, 380),
-    ("Covent Garden",     520, 360),
-    ("Trafalgar Square",  430, 430),
-    ("Globe Theatre",     720, 410),
+    ("The Charterhouse",  600, 190),
+    ("British Museum",    370, 270),
+    ("St Paul's",         620, 260),
+    ("Tower of London",   830, 380),
+    ("Piccadilly Circus", 320, 380),
+    ("Covent Garden",     460, 360),
+    ("Trafalgar Square",  390, 430),
+    ("Globe Theatre",     680, 410),
     ("Hyde Park",         180, 510),
-    ("Buckingham Palace", 380, 540),
-    ("Big Ben",           500, 540),
-    ("Waterloo",          610, 510),
-    ("Elephant & Castle", 760, 540),
+    ("Buckingham Palace", 280, 540),
+    ("Big Ben",           430, 540),
+    ("Waterloo",          530, 460),
+    ("Elephant & Castle", 620, 560),
 ]
 
 # (city_a, city_b, length, colour)
@@ -86,7 +86,6 @@ _ROUTE_DEFS: List[Tuple[str, str, int, TrainColor]] = [
     ("Covent Garden",     "St Paul's",           3, TrainColor.LOCOMOTIVE),
     ("Covent Garden",     "Trafalgar Square",    1, TrainColor.BLACK),
     ("Covent Garden",     "Trafalgar Square",    1, TrainColor.PINK),
-    ("Covent Garden",     "Waterloo",            2, TrainColor.PINK),
 
     # East / south-east
     ("St Paul's",         "Tower of London",     3, TrainColor.YELLOW),
