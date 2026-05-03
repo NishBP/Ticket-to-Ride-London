@@ -23,12 +23,12 @@ _CITY_DEFS: List[Tuple[str, int, int]] = [
     ("Baker Street",      150, 180),
     ("The Charterhouse",  600, 190),
     ("British Museum",    370, 270),
-    ("St Paul's",         620, 260),
+    ("St Paul's",         620, 280),
     ("Tower of London",   830, 380),
     ("Piccadilly Circus", 320, 380),
     ("Covent Garden",     460, 360),
     ("Trafalgar Square",  390, 430),
-    ("Globe Theatre",     680, 410),
+    ("Globe Theatre",     610, 380),
     ("Hyde Park",         180, 510),
     ("Buckingham Palace", 280, 540),
     ("Big Ben",           430, 540),
@@ -140,20 +140,31 @@ _TICKET_DEFS: List[Tuple[str, str, int]] = [
     ("Buckingham Palace", "Tower of London",   7),
 ]
 
-# Standard 110-card Train Car deck composition (12 of each colour, 14
-# locomotives). Adjust here if a smaller London-edition deck is
-# preferred — only this list changes.
+# London deck is 6 cards of 6 colours, with 8 locomotives. 
 _DECK_COMPOSITION: Dict[TrainColor, int] = {
-    TrainColor.PINK: 12,
-    TrainColor.WHITE: 12,
-    TrainColor.BLUE: 12,
-    TrainColor.YELLOW: 12,
-    TrainColor.ORANGE: 12,
-    TrainColor.BLACK: 12,
-    TrainColor.RED: 12,
-    TrainColor.GREEN: 12,
-    TrainColor.LOCOMOTIVE: 14,
+    TrainColor.PINK: 6,
+    TrainColor.BLUE: 6,
+    TrainColor.YELLOW: 6,
+    TrainColor.ORANGE: 6,
+    TrainColor.BLACK: 6,
+    TrainColor.GREEN: 6,
+    TrainColor.LOCOMOTIVE: 8,
 }
+
+
+# Original Deck Design: 12 cards of 8 colours, plus 14 locomotives.
+# Not useful for our London map
+# _DECK_COMPOSITION: Dict[TrainColor, int] = {
+#     TrainColor.PINK: 12,
+#     TrainColor.WHITE: 12,
+#     TrainColor.BLUE: 12,
+#     TrainColor.YELLOW: 12,
+#     TrainColor.ORANGE: 12,
+#     TrainColor.BLACK: 12,
+#     TrainColor.RED: 12,
+#     TrainColor.GREEN: 12,
+#     TrainColor.LOCOMOTIVE: 14,
+# }
 
 
 class LondonMapFactory:
