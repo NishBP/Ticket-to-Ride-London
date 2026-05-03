@@ -157,6 +157,24 @@ class TkGui(GameObserver):
         self._ticket_frame = tk.Frame(panel, bg="#FFFFFF")
         self._ticket_frame.pack(fill=tk.X, padx=10, pady=4)
 
+        # route scoring table
+        # , (5, 10), (6, 15) - 5 and 6 length routes not in the London map
+        tk.Label(
+            panel, text="Route Scoring", font=("Segoe UI", 9, "bold"),
+            fg="#78909C", bg="#FFFFFF",
+        ).pack(pady=(10, 0))
+        scoring_frame = tk.Frame(panel, bg="#FFFFFF")
+        scoring_frame.pack(fill=tk.X, padx=10, pady=4)
+        tk.Label(
+            scoring_frame, text="Length  Points",
+            font=("Segoe UI", 8, "bold"), bg="#FFFFFF", anchor=tk.W,
+        ).pack(fill=tk.X)
+        for length, points in [(1, 1), (2, 2), (3, 4), (4, 7)]:
+            tk.Label(
+                scoring_frame, text=f"  {length}        {points}",
+                font=("Segoe UI", 8), bg="#FFFFFF", anchor=tk.W,
+            ).pack(fill=tk.X)
+
     # ── right panel ─────────────────────────────────────────────
 
     def _build_deck_panel(self, parent: tk.Frame) -> None:
