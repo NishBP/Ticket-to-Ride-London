@@ -23,7 +23,8 @@ from .scorer import Scorer
 
 
 # London edition: smaller play area, fewer trains.
-STARTING_TRAINS = 11
+# 17 trains in the London version of the game!
+STARTING_TRAINS = 17
 INITIAL_TRAIN_CARD_HAND = 4
 INITIAL_TICKET_OFFER = 3
 INITIAL_TICKET_MIN_KEEP = 2
