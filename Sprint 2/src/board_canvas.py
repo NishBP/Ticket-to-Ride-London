@@ -50,8 +50,8 @@ TEXT_ON_COLOR: Dict[TrainColor, str] = {
 
 # Drawing constants
 CITY_RADIUS = 14
-ROUTE_WIDTH = 7
-SEGMENT_GAP = 4
+ROUTE_WIDTH = 12
+SEGMENT_GAP = 12
 CITY_MARGIN = 22  # keep segments clear of the city node
 
 
@@ -177,6 +177,14 @@ class BoardCanvas:
             t1 = (i * (seg_len + SEGMENT_GAP) + seg_len) / dist
             sx, sy = x1 + dx * t0, y1 + dy * t0
             ex, ey = x1 + dx * t1, y1 + dy * t1
+
+            border = self._canvas.create_line(
+                sx, sy, ex, ey,
+                width=ROUTE_WIDTH + 4,
+                fill=outline,
+                capstyle=tk.ROUND,
+                tags=(tag, "route"),
+            )
 
             item = self._canvas.create_line(
                 sx, sy, ex, ey,

@@ -39,28 +39,28 @@ _CITY_DEFS: List[Tuple[str, int, int]] = [
 # (city_a, city_b, length, colour)
 _ROUTE_DEFS: List[Tuple[str, str, int, TrainColor]] = [
     # Top / north-west
-    ("Regent's Park",     "King's Cross",        4, TrainColor.GREEN),
+    ("Regent's Park",     "King's Cross",        3, TrainColor.GREEN),
     ("Regent's Park",     "Baker Street",        2, TrainColor.BLUE),
-    ("Regent's Park",     "British Museum",      2, TrainColor.YELLOW),
+    ("Regent's Park",     "British Museum",      3, TrainColor.YELLOW),
 
     # Baker Street / west side
     ("Baker Street",      "British Museum",      4, TrainColor.ORANGE),
     ("Baker Street",      "Hyde Park",           4, TrainColor.BLACK),
-    ("Baker Street",      "Piccadilly Circus",   3, TrainColor.LOCOMOTIVE),
+    ("Baker Street",      "Piccadilly Circus",   4, TrainColor.LOCOMOTIVE),
 
     # British Museum / centre-left
     ("British Museum",    "Piccadilly Circus",   2, TrainColor.LOCOMOTIVE),
     ("British Museum",    "Covent Garden",       1, TrainColor.LOCOMOTIVE),
     ("British Museum",    "Covent Garden",       1, TrainColor.LOCOMOTIVE),
     ("British Museum",    "The Charterhouse",    4, TrainColor.BLUE),
-    ("British Museum",    "King's Cross",        3, TrainColor.BLACK),
+    ("British Museum",    "King's Cross",        2, TrainColor.BLACK),
 
     # North / north-east
     ("King's Cross",      "The Charterhouse",    3, TrainColor.PINK),
-    ("The Charterhouse",  "Brick Lane",          4, TrainColor.GREEN),
+    ("The Charterhouse",  "Brick Lane",          3, TrainColor.GREEN),
     ("The Charterhouse",  "St Paul's",           1, TrainColor.BLACK),
     ("Brick Lane",        "St Paul's",           3, TrainColor.ORANGE),
-    ("Brick Lane",        "Tower of London",     4, TrainColor.BLUE),
+    ("Brick Lane",        "Tower of London",     3, TrainColor.BLUE),
 
     # Piccadilly / Hyde Park / Buckingham Palace
     ("Piccadilly Circus", "Hyde Park",           2, TrainColor.LOCOMOTIVE),
@@ -78,8 +78,8 @@ _ROUTE_DEFS: List[Tuple[str, str, int, TrainColor]] = [
     ("Trafalgar Square",  "Big Ben",             1, TrainColor.LOCOMOTIVE),
     ("Trafalgar Square",  "Waterloo",            2, TrainColor.LOCOMOTIVE),
     ("Buckingham Palace", "Big Ben",             2, TrainColor.GREEN),
-    ("Big Ben",           "Elephant & Castle",   4, TrainColor.YELLOW),
-    ("Waterloo",          "Elephant & Castle",   3, TrainColor.ORANGE),
+    ("Big Ben",           "Elephant & Castle",   3, TrainColor.YELLOW),
+    ("Waterloo",          "Elephant & Castle",   2, TrainColor.ORANGE),
 
     # Covent Garden / St Paul's / Globe Theatre
     ("Covent Garden",     "St Paul's",           3, TrainColor.LOCOMOTIVE),
@@ -98,7 +98,7 @@ _ROUTE_DEFS: List[Tuple[str, str, int, TrainColor]] = [
     ("Waterloo",          "Big Ben",             1, TrainColor.BLUE),
     ("Waterloo",          "Globe Theatre",       2, TrainColor.PINK),
 ]
-
+# Original Routes Design
 # _ROUTE_DEFS: List[Tuple[str, str, int, TrainColor]] = [
 #     ("King's Cross",      "Regent's Park",      5, TrainColor.RED),
 #     ("King's Cross",      "Brick Lane",         5, TrainColor.WHITE),
