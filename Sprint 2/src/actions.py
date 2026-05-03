@@ -186,7 +186,10 @@ class DrawDestinationTicketsAction(Action):
         return list(self._kept)
 
     def validate(self, game: "Game", player: "Player") -> None:
-        if game.destination_ticket_deck.remaining == 0:
+        if (
+            game.destination_ticket_deck.remaining == 0
+            and game._pending_destination_offer is None
+        ):
             raise ValueError("Destination Ticket deck is empty.")
         if game.draws_remaining_this_turn < 2:
             raise ValueError("Cannot draw destination tickets after drawing a train card.")
@@ -202,7 +205,8 @@ class DrawDestinationTicketsAction(Action):
             raise ValueError("Duplicate kept indices.")
 
     def execute(self, game: "Game", player: "Player") -> None:
-        offered = game.destination_ticket_deck.draw(self.DRAW_COUNT)
+        ##offered = game.destination_ticket_deck.draw(self.DRAW_COUNT)
+        offered = game.consume_destination_offer()
         self._offered = offered
         kept = [offered[i] for i in self._kept_indices if i < len(offered)]
         returned = [t for t in offered if t not in kept]
