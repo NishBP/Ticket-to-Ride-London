@@ -128,17 +128,41 @@ _ROUTE_DEFS: List[Tuple[str, str, int, TrainColor]] = [
 
 # (start, end, points)
 _TICKET_DEFS: List[Tuple[str, str, int]] = [
-    ("King's Cross",      "Buckingham Palace", 6),
-    ("Baker Street",      "Tower of London",   5),
-    ("Hyde Park",         "Brick Lane",        7),
-    ("Trafalgar Square",  "Globe Theatre",     4),
-    ("Regent's Park",     "Elephant & Castle", 8),
-    ("Piccadilly Circus", "Waterloo",          3),
-    ("British Museum",    "Globe Theatre",     4),
-    ("Hyde Park",         "St Paul's",         5),
-    ("Big Ben",           "Brick Lane",        6),
-    ("Buckingham Palace", "Tower of London",   7),
+    ("Baker Street",      "British Museum", 1),
+    ("Baker Street",      "Piccadilly Circus", 1),
+    ("Buckingham Palace", "Big Ben", 2),
+    ("British Museum",    "St Paul's", 2),
+    ("Piccadilly Circus", "Waterloo", 2),
+    ("St Paul's",         "Globe Theatre", 2),
+    ("Trafalgar Square",  "Waterloo", 2),
+    ("Trafalgar Square",  "Tower of London", 3),
+    ("Hyde Park",         "Piccadilly Circus", 3),
+    ("Covent Garden",     "Globe Theatre", 3),
+    ("Globe Theatre",     "Elephant & Castle", 3),
+    ("Baker Street",      "Trafalgar Square", 4),
+    ("Buckingham Palace", "Waterloo", 4),
+    ("Covent Garden",     "Tower of London", 4),
+    ("Regent's Park",     "British Museum", 5),
+    ("Regent's Park",     "King's Cross", 5),
+    ("King's Cross",      "British Museum", 5),
+    ("Big Ben",           "Elephant & Castle", 5),
+    ("Hyde Park",         "Big Ben", 6),
+    ("The Charterhouse",  "Brick Lane", 6),
 ]
+
+
+# _TICKET_DEFS: List[Tuple[str, str, int]] = [
+#     ("King's Cross",      "Buckingham Palace", 6),
+#     ("Baker Street",      "Tower of London",   5),
+#     ("Hyde Park",         "Brick Lane",        7),
+#     ("Trafalgar Square",  "Globe Theatre",     4),
+#     ("Regent's Park",     "Elephant & Castle", 8),
+#     ("Piccadilly Circus", "Waterloo",          3),
+#     ("British Museum",    "Globe Theatre",     4),
+#     ("Hyde Park",         "St Paul's",         5),
+#     ("Big Ben",           "Brick Lane",        6),
+#     ("Buckingham Palace", "Tower of London",   7),
+# ]
 
 # London deck is 6 cards of 6 colours, with 8 locomotives. 
 _DECK_COMPOSITION: Dict[TrainColor, int] = {
