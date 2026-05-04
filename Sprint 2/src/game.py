@@ -10,6 +10,7 @@ from .actions import (
     DrawTrainCardAction,
 )
 from .board import Board
+from .cards import DestinationTicket
 from .decks import (
     DestinationTicketDeck,
     FaceUpTrainCardArea,
@@ -23,7 +24,8 @@ from .scorer import Scorer
 
 
 # London edition: smaller play area, fewer trains.
-STARTING_TRAINS = 11
+# 17 trains in the London version of the game!
+STARTING_TRAINS = 17
 INITIAL_TRAIN_CARD_HAND = 4
 INITIAL_TICKET_OFFER = 3
 INITIAL_TICKET_MIN_KEEP = 2
@@ -57,6 +59,7 @@ class Game:
         self._current_index = 0
         self._draws_remaining_this_turn = DRAWS_PER_TURN
         self._final_round_trigger: Optional[Player] = None
+        self._pending_destination_offer: Optional[List["DestinationTicket"]] = None ###
 
     # -- collaborators (read-only) -------------------------------------
 
@@ -164,6 +167,27 @@ class Game:
             0, self._draws_remaining_this_turn - n
         )
 
+    ###
+    ###
+
+    def peek_destination_offer(self) -> List["DestinationTicket"]:
+        if self._pending_destination_offer is None:
+            self._pending_destination_offer = self._destination_ticket_deck.draw(
+                DrawDestinationTicketsAction.DRAW_COUNT
+            )
+        return list(self._pending_destination_offer)
+
+    def consume_destination_offer(self) -> List["DestinationTicket"]:
+        if self._pending_destination_offer is not None:
+            offered = self._pending_destination_offer
+            self._pending_destination_offer = None
+            return offered
+        return self._destination_ticket_deck.draw(
+            DrawDestinationTicketsAction.DRAW_COUNT
+        )
+
+    ###
+    
     def end_turn(self) -> None:
         finished_player = self.current_player
         for o in self._observers:
